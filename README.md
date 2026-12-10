@@ -499,26 +499,38 @@ month in the Mexico Central Azure region.
 | Azure Service | Configuration | Estimated CAD/Month |
 |---|---|---:|
 | AKS Management | Free tier | $0.00 |
-| Azure Virtual Machine | Standard_D2as_v4 | $120.00 |
-| Managed Disk | Premium SSD, 128 GB | $30.00 |
-| Azure Service Bus | Basic | $1.00 |
+| Azure Virtual Machine | Standard_D2as_v4 | $110.74 |
+| Managed Disk | Premium SSD, 128 GB | $31.04 |
+| Azure Service Bus | Basic | $0.0031 |
 | Azure Cosmos DB | Serverless | $3.00 |
-| Azure Event Hubs | Basic, 1 TU | $18.00 |
-| Azure Stream Analytics | Standard V2, 1/3 SU | $45.00 |
-| Azure Blob Storage | Hot LRS | $1.00 |
+| Azure Event Hubs | Basic, 1 TU | $17.23 |
+| Azure Stream Analytics | Standard V2, 1/3 SU | $126.44 |
+| Azure Blob Storage | Hot LRS | $0.11 |
 | Azure Load Balancer | Standard | $28.00 |
-| Public IP Addresses | 2 | $12.00 |
-| Network Traffic | Estimated usage | $5.00 |
-| **Total** | | **$263.00** |
+| Public IP Addresses | 2 | $10.51 |
+| Network Traffic | 10 GB, assumed free allowance | $0.00 |
+| **Total** | | **$327.07** |
 
-Estimated annual cost: $3,156 CAD.
+Estimated annual cost: $3,924.84 CAD.
 
-Estimated infrastructure cost per order: $0.0263 CAD.
+Estimated infrastructure cost per order: $0.0327 CAD.
 
-These figures are preliminary budgeting estimates and are
-not verified regional retail price quotations. Actual costs
-depend on regional rates, database request units, network
-traffic, storage transactions and resource usage.
+Pricing was retrieved from the Microsoft Azure Retail Prices
+API in CAD for Mexico Central on December 9, 2026.
+
+Most service costs are based on retrieved retail rates.
+Cosmos DB and Load Balancer costs remain estimated because
+their regional prices could not be retrieved successfully.
+
+Stream Analytics pricing assumes one-third of the full
+Standard V2 hourly rate. Fractional billing rates require
+further verification.
+
+Actual costs depend on usage, regional rates, database
+request units, storage transactions and network traffic.
+
+Pricing API reference:
+https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices
 
 The application has not been load-tested at 10,000 orders
 per month.
