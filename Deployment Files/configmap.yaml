@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bestbuy-config
+data:
+  ORDER_QUEUE_NAME: "orders"
+  ORDER_DB_API: "cosmosdbsql"
+  AZURE_COSMOS_RESOURCEENDPOINT: "https://bestbuy-cosmos-41292622.documents.azure.com:443/"
+  ORDER_DB_NAME: "bestbuydb"
+  ORDER_DB_CONTAINER_NAME: "orders"
+  ORDER_DB_PARTITION_KEY: "store"
+  ORDER_DB_PARTITION_VALUE: "bestbuy"
+  USE_WORKLOAD_IDENTITY_AUTH: "false"
